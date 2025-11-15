@@ -1,0 +1,352 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --COLOR1:rgb(251, 241, 230);
+    --COLOR2:#e9f2f4;
+    --FONT:'Gill Sans', Calibri, 'Trebuchet MS', sans-serif;
+   
+}
+#main_products
+{
+    display: flex;
+    flex-direction: column;
+    gap:20%;
+    top: 0;
+    background-color: (--COLOR2);    
+}
+
+#header
+{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgba(255, 255, 255, 0.2); 
+    backdrop-filter: blur(5px); 
+    background-color:white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    height: 16vh;
+    padding: 6px;
+    
+
+#sign
+{
+    max-width: 100%;
+    max-height: 100%;
+    height: auto;
+   
+}
+
+}
+.link
+{
+    color: black;
+    text-decoration: none;
+    font-family: var(--FONT);
+    font-weight: 400;
+    transition: all 1s;
+}
+
+
+
+
+#image
+{
+    background-image: url(../images/products_p.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 54vh;
+    min-width: 54vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    
+    
+   
+}
+h1{
+    font-size: 4rem;             
+    font-weight: 900;            
+    color: rgba(255, 255, 255, 0.7); 
+    text-transform: uppercase;    
+    text-align: center;
+    margin: 0;
+    line-height: 1;
+    font-family: var(--FONT);
+
+}
+@keyframes moveUp {
+    from {
+      transform: translateY(3rem);
+      opacity: 0.7; 
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  
+h4
+{  
+   
+        animation: moveUp 1.5s ease-out forwards;
+        font-size: 3rem;             
+        font-weight: 900;            
+        color: rgba(255, 255, 255, 0.9); 
+        text-transform: uppercase;    
+        text-align: center;
+        margin: 0;
+        line-height: 1;
+        font-family:var(--FONT) ;
+}
+
+
+#buttons_perimeter
+{
+display: flex;
+flex-direction: column;
+height:20vh ;
+margin-bottom: 4vh;
+}
+
+.buttons
+{
+    display: flex;
+    flex-direction: row;
+    gap:1%;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1vh;
+    margin-bottom: 1vh;
+    padding-bottom: 4%;
+   
+   
+}
+.button 
+{
+    
+    background-color:  #FCB2CE;;
+    color: white;
+    height: 10vh;
+    text-align: center;
+    border-radius: 30px;
+    justify-content: center;
+    font-size: 19px;
+    font-family: var(--FONT);
+    padding:4%;
+    padding-bottom: 4%;
+    padding-top: 2vh;
+    width: 20vw;
+}
+.button:hover
+{
+    background-color: #B0DDEB;
+} 
+#pictures
+{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   margin-top:4vh;
+   
+}
+.evry_image_by_it_self
+{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 70vw;
+    margin-bottom: 10vh;
+}
+.roundimag
+{
+    border-radius: 50%;
+    margin-bottom:1vh ;
+    height: auto;
+    width: auto;
+    max-width: 100%;
+ 
+}
+.text
+{
+   font-size:2rem;
+   font-family: var(--FONT);
+}
+
+
+#but{
+
+    background-color: black;
+    border-radius: 30px;
+    font-family: var(--FONT);
+    color: white;
+   width: 24vw;
+   height: 7vw;
+   text-align: center;
+   justify-content: center;
+   align-self: center;
+   font-size: 1rem;
+    padding:10px;
+    margin-left: 3vw;;
+    margin-top: 2vh;
+    margin-bottom: 7vh;
+    transition: all 1s;
+  
+  
+    
+}
+#but:hover{
+    color: #c43c70;
+    border-radius: 35%;
+    transform: scale(80%,80%);
+
+}
+
+#table
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+#footer
+{
+   
+    display: flex;
+    flex-direction: column;
+    border-top:solid black 0.4px;
+    background-color: #e9f2f4;
+
+.line1
+{
+    display: flex;
+   align-items: center;
+   justify-content: center;
+   font-size: 0.8rem;
+   font-family: var(--FONT);
+   color: #c43c70;
+   height: 4vh;  
+}
+
+}
+h5{
+    font-size: 1.5rem;
+    margin-bottom: 3vh;
+    font-family: var(--FONT);
+    
+}
+
+
+
+@media screen and ( min-width : 768px) 
+{
+      #header{
+    height: 12vh;
+    }
+    #image
+    {
+        background-size: 100% ;
+        min-height: 90vh;
+        min-width: 100vw;
+        margin-bottom: 4vh;
+    }
+    
+h1{
+   
+    font-size: 6rem;             
+    font-weight: 900;            
+    color: rgba(255, 255, 255, 0.7); 
+    text-transform: uppercase;    
+    text-align: center;
+    margin: 0;
+    line-height: 1;
+    font-family: var(--FONT);
+  
+  }
+  h4
+  {  
+      
+      font-size: 3rem;             
+      font-weight: 900;            
+      color: rgba(255, 255, 255, 0.9); 
+      text-align: center;
+      text-transform: uppercase;    
+      animation: moveUp 1.5s ease-out forwards;
+      margin: 0;
+      line-height: 1;
+      font-family:var(--FONT) ;
+  }
+  
+    #buttons_perimeter
+    {
+    flex-direction: row;
+    gap: 1%;
+    justify-content: center;
+    }
+    .button 
+    {
+    font-size: 25px;
+    width: 12vw;
+    }
+    #pictures
+    {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        justify-content: space-evenly;
+    }
+    .evry_image_by_it_self
+    {
+        width: 27vw;
+    }
+    .line1
+    {
+        font-size: 2rem;
+        font-family: var(--FONT);
+        color: #c43c70;
+        height: 12vh; 
+    }
+    .link
+   {
+    font-weight: 900;
+    font-size: 120%;
+    transition: all 1s;
+}
+h1
+{
+    font-size:10rem;
+
+}
+h4
+{
+    font-size:3rem;
+
+}
+
+#but{ 
+    width: 10vw;
+    height: 3vw;
+     margin-right: 8vw;
+}
+#footer{
+  
+.line1
+{
+   font-size: 1.2rem;
+   height: 6vh;  
+}
+}
+
+}
